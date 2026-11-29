@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hello, I'm the person behind Zuujis
+# Welcome to Zuujis
 
 **Building connected spaces for ideas, creativity and play.**
 

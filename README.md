@@ -1,53 +1,49 @@
 <div align="center">
 
-# Welcome to Zuujis
+# ZUUJIS
 
-**Building connected spaces for ideas, creativity and play.**
+**Ideas · Creativity · Games · Open Source**
 
-[Visit Zuujis](https://zuujis.com) · [Explore Visions](https://visions.zuujis.com) · [Browse the projects](https://github.com/zuujiscom)
+[Visit zuujis.com](https://zuujis.com)　·　[Explore Visions](https://visions.zuujis.com)
 
 </div>
 
 ---
 
-I make websites, native macOS software, games and tools. Zuujis is where these projects come together: a growing ecosystem built around sharing ideas and making things useful to others.
-
-## Find your way around
+## Explore the Zuujis organizations
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 <a href="https://github.com/zuujiscom">Zuujis</a></h3>
-      Websites, games and open-source software, with <a href="https://zuujis.com">zuujis.com</a> as the hub for the ecosystem.
+    <td width="33%" valign="top">
+      <h3>🌐 Zuujis</h3>
+      Websites, games and software, connected through the Zuujis hub.
       <br /><br />
-      <a href="https://github.com/zuujiscom">Explore the organization →</a>
+      <a href="https://github.com/zuujiscom"><strong>Explore Zuujis →</strong></a>
     </td>
-    <td width="50%" valign="top">
-      <h3>🎨 <a href="https://github.com/zuujis-craft">Zuujis Craft</a></h3>
-      Craft app forks and creative tools, built on the open-source work of <a href="https://github.com/storytold">Storytold</a>.
+    <td width="33%" valign="top">
+      <h3>🎨 Zuujis Craft</h3>
+      Creative app forks and tools, built on Storytold's open-source projects.
       <br /><br />
-      <a href="https://github.com/zuujis-craft">Explore the organization →</a>
+      <a href="https://github.com/zuujis-craft"><strong>Explore Craft →</strong></a>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>🎁 <a href="https://github.com/zuujis-cc0">Zuujis CC0</a></h3>
-      Public-domain art, textures, 3D models, sounds and game assets to use in your own projects.
+    <td width="33%" valign="top">
+      <h3>🎁 Zuujis CC0</h3>
+      Public-domain art, models, textures, sounds and game assets.
       <br /><br />
-      <a href="https://github.com/zuujis-cc0/cc0-catalog">Browse the asset catalogue →</a>
+      <a href="https://github.com/zuujis-cc0"><strong>Explore CC0 →</strong></a>
     </td>
   </tr>
 </table>
 
-## A little more to explore
+## Around Zuujis
 
-💡 [**Zuujis Visions**](https://visions.zuujis.com) — share visions for a better world and develop ideas with other people.
+**[zuujis.com](https://zuujis.com)** is the hub for the ecosystem, bringing its sites, services and shared account together.
 
-🎵 [**Zuujis Media Player**](https://github.com/zuujiscom/zuujis-media-player) — a native music player for macOS.
-
-🎚️ [**AudioEqualizer**](https://github.com/zuujiscom/AudioEqualizer) — system-wide audio controls for macOS.
-
-🟢 [**Green Fork Sync**](https://github.com/zuujis-craft/green-fork-sync) — keep forks up to date with upstream commits whose checks have passed.
+- 💡 [**Visions**](https://visions.zuujis.com) — share and develop ideas for a better world.
+- 🎨 [**Craft**](https://craft.zuujis.com) — creative apps in your browser.
+- 🕹️ [**Games**](https://games.zuujis.com) — free browser games.
+- 📻 [**Radio**](https://radio.zuujis.com) — discover and listen to internet radio.
+- 🎁 [**CC0 catalogue**](https://github.com/zuujis-cc0/cc0-catalog) — browse assets for your own projects.
 
 ---
 

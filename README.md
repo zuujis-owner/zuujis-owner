@@ -12,28 +12,17 @@
 
 ## Explore the Zuujis organizations
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🌐 Zuujis</h3>
-      Websites, games and software, connected through the Zuujis hub.
-      <br /><br />
-      <a href="https://github.com/zuujiscom"><strong>Explore Zuujis →</strong></a>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🎨 Zuujis Craft</h3>
-      Creative app forks and tools, built on Storytold's open-source projects.
-      <br /><br />
-      <a href="https://github.com/zuujis-craft"><strong>Explore Craft →</strong></a>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🎁 Zuujis CC0</h3>
-      Public-domain art, models, textures, sounds and game assets.
-      <br /><br />
-      <a href="https://github.com/zuujis-cc0"><strong>Explore CC0 →</strong></a>
-    </td>
-  </tr>
-</table>
+### 🌐 [Zuujis](https://github.com/zuujiscom)
+
+Websites, games and software, connected through the Zuujis hub.
+
+### 🎨 [Zuujis Craft](https://github.com/zuujis-craft)
+
+Creative app forks and tools, built on [Storytold](https://github.com/storytold)'s open-source projects.
+
+### 🎁 [Zuujis CC0](https://github.com/zuujis-cc0)
+
+Public-domain art, models, textures, sounds and game assets.
 
 ## Around Zuujis
 

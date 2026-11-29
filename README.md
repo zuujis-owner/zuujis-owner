@@ -4,7 +4,7 @@
 
 **Ideas · Creativity · Games · Open Source**
 
-[Visit zuujis.com](https://zuujis.com)　·　[Explore Visions](https://visions.zuujis.com)
+[Visit zuujis.com](https://zuujis.com)
 
 </div>
 
